@@ -1,0 +1,255 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-image: url('./public/header_bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 13vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: 34px;
+}
+
+.header{
+    position: sticky;
+    top: 0;
+}
+
+section{
+    margin: 20px;
+    height: 80vh;
+}
+
+.logo{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    margin-left: 25px;
+}
+
+.header-title{
+    color: white;
+    font-weight: bold;
+    margin-left: 40px;
+}
+
+.nav-bar{
+    width: 100%;
+    position: -webkit-sticky;
+    top: 0;
+}
+
+.nav-section{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    background-color: #d4d4d4;
+}
+
+.nav-buttons{
+    text-align: center;
+    height: 40px;
+    width: auto;
+    border-radius: 6px;
+    color: white;
+    margin: 15px 25px;
+    font-size: 20px;
+    background-color: rgb(99, 133, 172);
+    padding-top: 7px;
+}
+
+.nav-a{
+    text-decoration: none;
+    color: white;
+    padding: 15px;
+}
+
+.home-div1{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.home-div2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.home-image{
+    height: 300px;
+    width: 100%;
+    margin-left: 50px;
+}
+
+.home-div-4{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.home-div-5{
+    margin-left: 15px;
+}
+
+.div5-head{
+    font-size: 38px;
+    font-family: "Century Gothic";
+    color: rgb(150, 7, 102);
+    margin-bottom: 10px;
+    font-weight: 100;
+}
+
+.div5-para{
+    font-size: 20px;
+}
+
+.home-div-6{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 60px;
+}
+
+.div6-head{
+    color: rgb(60, 117, 182);
+    font-size: 32px;
+    font-family: "century gothic";
+    font-weight: 100;
+    margin-top: 20px;
+}
+
+.about-head{
+    font-size: 38px;
+    font-family: "Century Gothic";
+    color: rgb(150, 7, 102);
+    margin-bottom: 10px;
+    font-weight: 100;
+}
+
+.about-para{
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.service-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.row-container{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.service-card{
+    background-color: rgb(226, 224, 222);
+    padding: 15px;
+    margin-top: 20px;
+}
+
+.service-button{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: 10px;
+    margin-right: 25px;
+}
+
+.ser-button{
+    height: 30px;
+    width: 100px;
+    border-width: 0;
+    color: white;
+    background-color: rgb(209, 65, 120);
+}
+
+.port-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.row-port-container{
+    display: flex;
+    flex-direction: row;
+    gap: 110px;
+    margin-bottom: 20px;
+}
+
+.port-card{
+    margin-top: 20px;
+}
+
+.portfolio-image{
+    height: 350px;
+    width: 500px;
+}
+
+.cont-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.contact-input{
+    height: 50px;
+    width: 500px;
+    margin-left: 30px;
+    margin-bottom: 15px;
+    font-size: 18px;
+    background-color: #d4d4d4;
+    border-width: 0;
+}
+
+.contact-textarea{
+    height: 100px;
+    width: 500px;
+    font-size: 18px;
+    background-color: #d4d4d4;
+    border-width: 0;
+    margin-top: 30px;
+}
+
+.name{
+    font-size: 25px;
+}
+
+.email{
+    font-size: 25px;
+}
+
+.message{
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.send-cont{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.send-button{
+    height: 40px;
+    width: 120px;
+    border-width: 0;
+    color: white;
+    background-color: rgb(209, 65, 120);
+}

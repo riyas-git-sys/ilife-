@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-image: url('./public/header_bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 13vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: 34px;
+    position: sticky;
+    top: 0;
+}
+
+.logo{
+    height: 100px;
+    width: 100px;
+    margin: 10px;
+    margin-left: 25px;
+}
+
+.header-title{
+    color: white;
+    font-weight: bold;
+    margin-left: 40px;
+}
+
+.nav-bar{
+    width: 100%;
+    position: sticky;
+    top: 1;
+}
+
+.nav-section{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    background-color: #d4d4d4;
+}
+
+.nav-buttons{
+    text-align: center;
+    height: 40px;
+    width: auto;
+    border-radius: 6px;
+    color: white;
+    margin: 15px 25px;
+    font-size: 20px;
+    background-color: rgb(99, 133, 172);
+    padding-top: 7px;
+}
+
+.nav-a{
+    text-decoration: none;
+    color: white;
+    padding: 15px;
+}
+
+.home-div1{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.home-div2{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.home-image{
+    height: 300px;
+    width: 100%;
+    margin-left: 50px;
+}
+
+.home-div-4{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.home-div-5{
+    margin-left: 15px;
+}
+
+.div5-head{
+    font-size: 38px;
+    font-family: "Century Gothic";
+    color: rgb(150, 7, 102);
+    margin-bottom: 10px;
+    font-weight: 100;
+}
+
+.div5-para{
+    font-size: 20px;
+}
+
+.home-div-6{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.div6-head{
+    color: rgb(60, 117, 182);
+    font-size: 36px;
+    font-family: "century gothic";
+    font-weight: 100;
+}
